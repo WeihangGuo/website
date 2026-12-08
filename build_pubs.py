@@ -119,9 +119,10 @@ def render_links(paper: dict) -> str:
 
     gh = links.get("github")
     if gh:
+        gh_msg = quote(gh, safe="")
         out.append(
             f'<a target="_blank" href="https://github.com/{gh}">\n'
-            f'                <img src="https://img.shields.io/badge/GitHub-{quote(gh, safe="")}-2ea44f.svg?logo=github" alt="GitHub">\n'
+            f'                <img src="https://img.shields.io/static/v1?label=GitHub&amp;message={gh_msg}&amp;color=2ea44f&amp;logo=github" alt="GitHub">\n'
             f'              </a>'
         )
 
